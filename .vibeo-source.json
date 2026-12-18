@@ -1,0 +1,8 @@
+{
+  "source": "https://github.com/hongji33/art-vp",
+  "sourceCommit": "2db6bf2892f6517f459f714b6577b41b32a482bf",
+  "sourceBranch": "main",
+  "synchronizedAt": "2026-12-18T05:20:38.784Z",
+  "note": "원본의 .github/workflows는 보안상 복제하지 않습니다.",
+  "privacyTransform": "인증서 이름 입력 제거"
+}
